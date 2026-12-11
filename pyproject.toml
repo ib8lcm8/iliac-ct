@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iliac-outflow-graph-learning"
+version = "0.1.0"
+description = "Contrastively trained anatomy-aware graph learning for identifying iliac outflow obstruction in recurrent varicose veins"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.4.3", "scipy==1.17.1", "torch==2.11.0", "nibabel==5.4.2"]
+
+[project.scripts]
+iliac-study = "iliac.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["iliac*"]
+
+[tool.black]
+target-version = ["py312"]
+line-length = 102
+
+[tool.isort]
+profile = "black"
+line_length = 102
+src_paths = ["code"]
+known_first_party = ["iliac"]
+
+[tool.ruff]
+line-length = 102
+target-version = "py312"
+
+[tool.mypy]
+strict = true
+files = ["code/iliac"]
+
+[tool.setuptools.package-data]
+iliac = ["published_accrual.csv"]

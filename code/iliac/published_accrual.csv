@@ -1,0 +1,16 @@
+scope,site,screened,reference,positive,segmentation_failed,source
+development,all,4832,1612,512,,Table 1
+temporal,all,1486,494,152,,Table 1
+external,all,1342,438,124,,Table 1
+silent,all,1046,289,94,11,Tables 1 and 6
+open,all,428,,,,Section 4.2
+retrospective,A,1896,632,203,,Table 5 panel A
+retrospective,B,1548,516,165,,Table 5 panel A
+retrospective,C,1424,475,152,,Table 5 panel A
+retrospective,D,1450,483,144,,Table 5 panel A
+external,E,742,246,71,,Table 5 panel A
+external,F,600,192,53,,Table 5 panel A
+silent,A,486,138,47,,Table 6 panel B
+silent,B,342,96,31,,Table 6 panel B
+silent,E,218,55,16,,Table 6 panel B
+printed_six_site_pool,all,6318,2106,664,,Table 5 printed pooled row

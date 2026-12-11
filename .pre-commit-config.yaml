@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: check-iliac
+        name: Check graph study source
+        language: system
+        entry: ruff check
+        types: [python]
+      - id: format-iliac
+        name: Check research source format
+        language: system
+        entry: black --check
+        types: [python]

@@ -1,0 +1,23 @@
+[paper]
+layers = 4
+pretrain_epochs = 120
+pretrain_batch = 64
+temperature = 0.10
+finetune_epochs = 60
+finetune_lr = 0.0003
+members = 5
+decision_threshold = 0.42
+decision_cost_probability = 0.30
+bootstrap_replicates = 2000
+
+[engineering]
+width = 64
+spectral_modes = 8
+negative_count = 63
+position_tolerance = 0.025
+seed = 417
+supervised_batch = 16
+pretrain_lr = 0.0003
+supervised_validation = 0.20
+patience = 12
+weight_decay = 0.01
